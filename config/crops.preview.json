@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Rau muống",
+    "days": 12,
+    "water": "Cao",
+    "capital": "Thấp",
+    "description": "Thu nhanh, dễ thử vụ đầu, phải để ý nước.",
+    "seed": 100000,
+    "price": 11000,
+    "shelf": 3
+  },
+  {
+    "id": 2,
+    "name": "Cà chua",
+    "days": 32,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Chăm đúng lúc được giá, trái dễ hỏng nếu chờ chợ.",
+    "seed": 160000,
+    "price": 17500,
+    "shelf": 4
+  },
+  {
+    "id": 3,
+    "name": "Khoai lang",
+    "days": 45,
+    "water": "Thấp",
+    "capital": "Vừa",
+    "description": "Ít phải tưới, đổi lại tiền bị giữ lâu và ngại ngập.",
+    "seed": 125000,
+    "price": 19000,
+    "shelf": 10
+  },
+  {
+    "id": 4,
+    "name": "Cải xanh",
+    "days": 15,
+    "water": "Vừa",
+    "capital": "Thấp",
+    "description": "Dễ xen lịch thu, cần kiểm tra sâu lá.",
+    "seed": 85000,
+    "price": 11500,
+    "shelf": 3
+  },
+  {
+    "id": 5,
+    "name": "Xà lách",
+    "days": 18,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Bán sớm có lợi, bất lợi trong đợt mưa dài.",
+    "seed": 135000,
+    "price": 14000,
+    "shelf": 2
+  },
+  {
+    "id": 6,
+    "name": "Mồng tơi",
+    "days": 14,
+    "water": "Cao",
+    "capital": "Thấp",
+    "description": "Dùng công tưới đổi lấy vòng quay ngắn.",
+    "seed": 90000,
+    "price": 12000,
+    "shelf": 3
+  },
+  {
+    "id": 7,
+    "name": "Hành lá",
+    "days": 20,
+    "water": "Vừa",
+    "capital": "Thấp",
+    "description": "Hợp khu nhỏ, giá chợ dao động mạnh.",
+    "seed": 110000,
+    "price": 12500,
+    "shelf": 3
+  },
+  {
+    "id": 8,
+    "name": "Rau mùi",
+    "days": 16,
+    "water": "Vừa",
+    "capital": "Thấp",
+    "description": "Ít vốn, thị trường dễ dư cung.",
+    "seed": 80000,
+    "price": 11000,
+    "shelf": 2
+  },
+  {
+    "id": 9,
+    "name": "Dưa leo",
+    "days": 24,
+    "water": "Cao",
+    "capital": "Vừa",
+    "description": "Cần tưới đều, lợi nếu thu kịp trước bão.",
+    "seed": 160000,
+    "price": 15000,
+    "shelf": 4
+  },
+  {
+    "id": 10,
+    "name": "Đậu cô ve",
+    "days": 25,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Tốn giờ hái, có lý do thuê theo việc.",
+    "seed": 140000,
+    "price": 15500,
+    "shelf": 5
+  },
+  {
+    "id": 11,
+    "name": "Đậu bắp",
+    "days": 27,
+    "water": "Thấp",
+    "capital": "Vừa",
+    "description": "Hợp tuyến nước yếu, thời gian bán ngắn.",
+    "seed": 120000,
+    "price": 16000,
+    "shelf": 3
+  },
+  {
+    "id": 12,
+    "name": "Ớt",
+    "days": 42,
+    "water": "Vừa",
+    "capital": "Cao",
+    "description": "Giá biến động lớn, hấp dẫn người chấp nhận rủi ro.",
+    "seed": 225000,
+    "price": 22500,
+    "shelf": 6
+  },
+  {
+    "id": 13,
+    "name": "Cà tím",
+    "days": 34,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Dễ so hiệu quả phun tay và drone trên diện tích lớn.",
+    "seed": 170000,
+    "price": 18000,
+    "shelf": 5
+  },
+  {
+    "id": 14,
+    "name": "Củ cải trắng",
+    "days": 23,
+    "water": "Vừa",
+    "capital": "Thấp",
+    "description": "Có thể đợi giá sau thu, nhạy với úng.",
+    "seed": 110000,
+    "price": 15000,
+    "shelf": 8
+  },
+  {
+    "id": 15,
+    "name": "Cà rốt",
+    "days": 39,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Đòi hỏi làm đất kỹ, hợp máy xới.",
+    "seed": 155000,
+    "price": 19000,
+    "shelf": 9
+  },
+  {
+    "id": 16,
+    "name": "Bắp",
+    "days": 46,
+    "water": "Vừa",
+    "capital": "Vừa",
+    "description": "Tốn đất, nhạy gió, đáng thử bao tiêu.",
+    "seed": 135000,
+    "price": 20000,
+    "shelf": 7
+  },
+  {
+    "id": 17,
+    "name": "Đậu phộng",
+    "days": 50,
+    "water": "Thấp",
+    "capital": "Vừa",
+    "description": "Hợp lô xa nước, thiệt hại cao khi lụt.",
+    "seed": 145000,
+    "price": 22000,
+    "shelf": 9
+  },
+  {
+    "id": 18,
+    "name": "Bí đỏ",
+    "days": 48,
+    "water": "Vừa",
+    "capital": "Cao",
+    "description": "Chiếm khu lâu, sau thu có thể chờ giá.",
+    "seed": 225000,
+    "price": 24000,
+    "shelf": 12
+  },
+  {
+    "id": 19,
+    "name": "Dưa hấu",
+    "days": 40,
+    "water": "Cao",
+    "capital": "Cao",
+    "description": "Lãi tiềm năng lớn, rủi ro tập trung khi chín đồng loạt.",
+    "seed": 235000,
+    "price": 25000,
+    "shelf": 6
+  },
+  {
+    "id": 20,
+    "name": "Dưa lưới",
+    "days": 55,
+    "water": "Vừa",
+    "capital": "Cao",
+    "description": "Phải kiểm soát ẩm và sâu, phần thưởng cho vườn vận hành tốt.",
+    "seed": 310000,
+    "price": 32000,
+    "shelf": 5
+  }
+]

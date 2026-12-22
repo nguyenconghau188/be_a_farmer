@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Vườn Nhà · Be a Farmer</title
+  ><link rel="stylesheet" href="/style.css" /><link rel="icon" href="data:," />
+  <body class="login">
+    <canvas aria-label="Bản đồ vườn. Kéo trên đất để chọn khu."></canvas>
+    <header>
+      <div class="panel brand">
+        <svg width="43" height="44" viewBox="0 0 44 44">
+          <g stroke="#30512e" stroke-width="3" stroke-linejoin="round">
+            <path fill="#89c839" d="M21 28Q3 30 3 10Q23 10 21 28" />
+            <path fill="#56ab41" d="M22 23Q20 4 41 3Q42 23 22 23" />
+            <path fill="none" d="M22 38V23L34 10M22 28L10 17" />
+            <path fill="#d99143" d="M4 40Q18 24 40 40Z" />
+          </g></svg
+        >Vườn Nhà
+      </div>
+      <div class="panel">
+        <span id="sun">☀</span>
+        <div>
+          <strong id="day">Ngày 1</strong><small id="month">Tháng 1</small>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <button id="ledger">
+        <b class="coin">₫</b>
+        <div><small>Tiền khả dụng</small><strong id="cash">…</strong></div>
+        <i data-icon="book"></i>
+      </button>
+      <button id="player"></button
+      ><button id="help" title="Hướng dẫn và chơi lại">?</button>
+    </header>
+    <div id="hint">Đang mở vườn…</div>
+    <nav id="menu">
+      <button id="guide">📖 Sổ cây</button
+      ><button id="shop">🌱 Cửa hàng</button>
+      <button id="market">🧺 Kho & chợ</button>
+      <button id="land">🌊 Đất & nước</button>
+      <button id="bank">🏦 Ngân hàng</button>
+      <button id="work">📋 Công việc</button>
+    </nav>
+    <div id="zoom">
+      <button id="plus" title="Phóng to">+</button
+      ><button id="home" title="Về giữa vườn"><i data-icon="target"></i></button
+      ><button id="minus" title="Thu nhỏ">−</button>
+    </div>
+    <footer>
+      <div class="panel tools">
+        <button id="select" class="green">
+          <i data-icon="select"></i>Chọn khu</button
+        ><button id="move" title="Di chuyển bản đồ">
+          <i data-icon="move"></i>
+        </button>
+      </div>
+      <button id="overview">Toàn vườn</button
+      ><button id="risk" aria-pressed="false">Nguy cơ lụt</button>
+      <div class="spacer"></div>
+      <div id="speeds" class="panel tools" aria-label="Tốc độ mô phỏng">
+        <button data-speed="hour" class="green" aria-pressed="true">1×</button>
+        <button data-speed="run4" aria-pressed="false">4×</button>
+        <button data-speed="run14" aria-pressed="false">14×</button>
+      </div>
+      <button id="fast" class="gold"></button>
+    </footer>
+    <button id="cancelEdit" hidden>Hủy sửa ranh ×</button
+    ><button id="resume" hidden></button>
+    <dialog id="modal"></dialog>
+    <script src="/phaser.js"></script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
